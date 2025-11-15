@@ -9,12 +9,23 @@ from typing import Optional, Any, Dict, List
 import numpy as np
 import pandas as pd
 from fastapi import FastAPI, Query, HTTPException
+from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 from starlette.concurrency import run_in_threadpool
 
 logger = logging.getLogger("uvicorn.error")
 
 app = FastAPI(title="SHL Assessment Recommender API")
+
+# Development-friendly CORS so a local Vite dev server (default: http://localhost:5173)
+# can call this API from the browser. For production, tighten this to specific origins.
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["*"],
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
 
 # globals
 rec: Optional[object] = None
