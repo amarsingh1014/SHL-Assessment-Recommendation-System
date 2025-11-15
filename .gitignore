@@ -1,0 +1,58 @@
+# Project-specific
+artifacts/
+.artifacts/                # alternate name
+/.diskcache                # diskcache storage
+/.cache/                   # local caches (huggingface, pip, etc.)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtualenvs and env files
+env/
+venv/
+myenv/
+.mypy_cache/
+.python-version
+.Python
+.idea/
+.vscode/
+*.egg-info/
+dist/
+build/
+
+# Test / coverage
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Jupyter / notebooks
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Data / model caches (large or reproducible artifacts)
+*.npy
+*.npz
+*.pt
+*.pth
+*.bin
+
+# HuggingFace / transformers cache (local)
+# Note: this is usually under the user's home dir ~/.cache, but include local .cache just in case
+hf_data/
+transformers_cache/
+model_cache/
+
+# dotenv / secrets
+.env
+.env.local
+.secrets/
+
+# Misc
+local_settings.py
