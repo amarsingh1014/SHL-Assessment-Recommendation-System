@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+pydantic
+requests
+jupyter
+ipykernel
+httpx
+faiss-cpu
+sentence-transformers
+numpy
+rank_bm25
+pandas
+beautifulsoup4
+streamlit
+torch

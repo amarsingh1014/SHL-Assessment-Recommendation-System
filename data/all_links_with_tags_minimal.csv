@@ -1,0 +1,460 @@
+url,title,test_type_full
+https://www.shl.com/products/product-catalog/view/account-manager-solution/,Account Manager Solution,"Competencies, Personality & Behavior, Ability & Aptitude, Biodata & Situational Judgement"
+https://www.shl.com/products/product-catalog/view/administrative-professional-short-form/,Administrative Professional - Short Form,"Ability & Aptitude, Knowledge & Skills, Personality & Behavior"
+https://www.shl.com/products/product-catalog/view/agency-manager-solution/,Agency Manager Solution,"Ability & Aptitude, Biodata & Situational Judgement, Personality & Behavior, Simulations/Situational"
+https://www.shl.com/products/product-catalog/view/apprentice-8-0-job-focused-assessment-4261/,Apprentice + 8.0 Job Focused Assessment,"Biodata & Situational Judgement, Personality & Behavior"
+https://www.shl.com/products/product-catalog/view/apprentice-8-0-job-focused-assessment/,Apprentice 8.0 Job Focused Assessment,"Biodata & Situational Judgement, Personality & Behavior"
+https://www.shl.com/products/product-catalog/view/bank-administrative-assistant-short-form/,Bank Administrative Assistant - Short Form,"Ability & Aptitude, Biodata & Situational Judgement, Knowledge & Skills, Personality & Behavior"
+https://www.shl.com/products/product-catalog/view/bank-collections-agent-short-form/,Bank Collections Agent - Short Form,"Ability & Aptitude, Biodata & Situational Judgement, Personality & Behavior"
+https://www.shl.com/products/product-catalog/view/bank-operations-supervisor-short-form/,Bank Operations Supervisor - Short Form,"Ability & Aptitude, Biodata & Situational Judgement, Personality & Behavior, Simulations/Situational"
+https://www.shl.com/products/product-catalog/view/bilingual-spanish-reservation-agent-solution/,Bilingual Spanish Reservation Agent Solution,"Biodata & Situational Judgement, Personality & Behavior, Simulations/Situational, Ability & Aptitude"
+https://www.shl.com/products/product-catalog/view/bookkeeping-accounting-auditing-clerk-short-form/,"Bookkeeping, Accounting, Auditing Clerk Short Form","Personality & Behavior, Simulations/Situational, Knowledge & Skills, Biodata & Situational Judgement, Ability & Aptitude"
+https://www.shl.com/products/product-catalog/view/branch-manager-short-form/,Branch Manager - Short Form,"Ability & Aptitude, Biodata & Situational Judgement, Personality & Behavior"
+https://www.shl.com/products/product-catalog/view/cashier-solution/,Cashier Solution,"Biodata & Situational Judgement, Ability & Aptitude, Personality & Behavior"
+https://www.shl.com/products/product-catalog/view/global-skills-development-report/,Global Skills Development Report,"Ability & Aptitude, Assessment Exercises, Biodata & Situational Judgement, Competencies, Development & 360, Personality & Behavior, Knowledge & Skills"
+https://www.shl.com/products/product-catalog/view/net-framework-4-5/,.NET Framework 4.5,Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/net-mvc-new/,.NET MVC (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/net-mvvm-new/,.NET MVVM (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/net-wcf-new/,.NET WCF (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/net-wpf-new/,.NET WPF (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/net-xaml-new/,.NET XAML (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/accounts-payable-new/,Accounts Payable (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/accounts-payable-simulation-new/,Accounts Payable Simulation (New),Simulations/Situational
+https://www.shl.com/products/product-catalog/view/accounts-receivable-new/,Accounts Receivable (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/accounts-receivable-simulation-new/,Accounts Receivable Simulation (New),Simulations/Situational
+https://www.shl.com/products/product-catalog/view/ado-net-new/,ADO.NET (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/adobe-experience-manager-new/,Adobe Experience Manager (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/adobe-photoshop-cc/,Adobe Photoshop CC,Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/aeronautical-engineering-new/,Aeronautical Engineering (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/aerospace-engineering-new/,Aerospace Engineering (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/agile-software-development/,Agile Software Development,"Knowledge & Skills, Development & 360"
+https://www.shl.com/products/product-catalog/view/agile-testing-new/,Agile Testing (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/ai-skills/,AI Skills,"Personality & Behavior, Knowledge & Skills"
+https://www.shl.com/products/product-catalog/view/amazon-web-services-aws-development-new/,Amazon Web Services (AWS) Development (New),"Knowledge & Skills, Development & 360"
+https://www.shl.com/products/product-catalog/view/android-development-new/,Android Development (New),"Knowledge & Skills, Development & 360"
+https://www.shl.com/products/product-catalog/view/angular-6-new/,Angular 6 (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/angularjs-new/,AngularJS (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/apache-hadoop-new/,Apache Hadoop (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/apache-hadoop-extensions-new/,Apache Hadoop Extensions (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/apache-hbase-new/,Apache HBase (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/apache-hive-new/,Apache Hive (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/apache-kafka-new/,Apache Kafka (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/apache-pig-new/,Apache Pig (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/apache-spark-new/,Apache Spark (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/asp-net-with-c-new/,ASP .NET with C# (New),"Knowledge & Skills, Competencies"
+https://www.shl.com/products/product-catalog/view/asp-net-4-5/,ASP.NET 4.5,Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/assessment-and-development-center-exercises/,Assessment and Development Center Exercises,"Assessment Exercises, Development & 360"
+https://www.shl.com/products/product-catalog/view/automata-fix-new/,Automata - Fix (New),"Simulations/Situational, Ability & Aptitude"
+https://www.shl.com/products/product-catalog/view/automata-sql-new/,Automata - SQL (New),"Simulations/Situational, Ability & Aptitude"
+https://www.shl.com/products/product-catalog/view/automata-new/,Automata (New),"Simulations/Situational, Ability & Aptitude"
+https://www.shl.com/products/product-catalog/view/automata-data-science-new/,Automata Data Science (New),"Simulations/Situational, Ability & Aptitude"
+https://www.shl.com/products/product-catalog/view/automata-data-science-pro-new/,Automata Data Science Pro (New),"Simulations/Situational, Ability & Aptitude"
+https://www.shl.com/products/product-catalog/view/automata-front-end/,Automata Front End,"Simulations/Situational, Ability & Aptitude"
+https://www.shl.com/products/product-catalog/view/automata-pro-new/,Automata Pro (New),"Simulations/Situational, Ability & Aptitude"
+https://www.shl.com/products/product-catalog/view/automata-selenium/,Automata Selenium,"Simulations/Situational, Ability & Aptitude"
+https://www.shl.com/products/product-catalog/view/automation-anywhere-rpa-development-new/,Automation Anywhere RPA Development (New),"Knowledge & Skills, Ability & Aptitude, Development & 360"
+https://www.shl.com/products/product-catalog/view/automotive-engineering-new/,Automotive Engineering (New),"Knowledge & Skills, Ability & Aptitude"
+https://www.shl.com/products/product-catalog/view/basic-biology-new/,Basic Biology (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/basic-computer-literacy-windows-10-new/,Basic Computer Literacy (Windows 10) (New),"Simulations/Situational, Knowledge & Skills"
+https://www.shl.com/products/product-catalog/view/basic-statistics-new/,Basic Statistics (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/biochemistry-new/,Biochemistry (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/biotech-lab-techniques-new/,Biotech Lab Techniques (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/cobol-programming-new/,COBOL Programming (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/computer-science-new/,Computer Science (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/contact-center-call-simulation-new/,Contact Center Call Simulation (New),Simulations/Situational
+https://www.shl.com/products/product-catalog/view/conversational-multichat-simulation/,Conversational Multichat Simulation,Simulations/Situational
+https://www.shl.com/products/product-catalog/view/core-java-advanced-level-new/,Core Java (Advanced Level) (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/core-java-entry-level-new/,Core Java (Entry Level) (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/count-out-the-money/,Count Out The Money,"Knowledge & Skills, Simulations/Situational"
+https://www.shl.com/products/product-catalog/view/css3-new/,CSS3 (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/culinary-skills-new/,Culinary Skills (New),"Knowledge & Skills, Competencies"
+https://www.shl.com/products/product-catalog/view/customer-service-phone-simulation/,Customer Service Phone Simulation,"Biodata & Situational Judgement, Simulations/Situational, Competencies"
+https://www.shl.com/products/product-catalog/view/customer-service-phone-solution/,Customer Service Phone Solution,"Biodata & Situational Judgement, Personality & Behavior, Simulations/Situational, Competencies"
+https://www.shl.com/products/product-catalog/view/cyber-risk-new/,Cyber Risk (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/data-entry-new/,Data Entry (New),Simulations/Situational
+https://www.shl.com/products/product-catalog/view/data-entry-alphanumeric-split-screen-us/,Data Entry Alphanumeric Split Screen - US,Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/data-entry-numeric-split-screen-us/,Data Entry Numeric Split Screen - US,Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/data-entry-ten-key-split-screen/,Data Entry Ten Key Split Screen,Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/data-science-new/,Data Science (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/data-warehousing-concepts/,Data Warehousing Concepts,Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/dependability-and-safety-instrument-dsi/,Dependability and Safety Instrument (DSI),"Personality & Behavior, Ability & Aptitude"
+https://www.shl.com/products/product-catalog/view/dermatology-new/,Dermatology (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/desktop-support-new/,Desktop Support (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/digital-advertising-new/,Digital Advertising (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/digital-readiness-development-report/,Digital Readiness Development Report - IC,"Personality & Behavior, Development & 360"
+https://www.shl.com/products/product-catalog/view/digital-readiness-development-report-manager/,Digital Readiness Development Report - Manager,"Personality & Behavior, Development & 360"
+https://www.shl.com/products/product-catalog/view/enterprise-java-beans-new/,Enterprise Java Beans (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/enterprise-leadership-report/,Enterprise Leadership Report 1.0,Personality & Behavior
+https://www.shl.com/products/product-catalog/view/enterprise-leadership-report-2-0/,Enterprise Leadership Report 2.0,Personality & Behavior
+https://www.shl.com/products/product-catalog/view/entry-level-cashier-solution/,Entry Level Cashier Solution,"Competencies, Personality & Behavior"
+https://www.shl.com/products/product-catalog/view/entry-level-customer-serv-retail-and-contact-center/,Entry Level Customer Serv-Retail & Contact Center,"Personality & Behavior, Competencies"
+https://www.shl.com/products/product-catalog/view/entry-level-customer-service-general-solution/,Entry Level Customer Service (General) Solution,"Competencies, Personality & Behavior"
+https://www.shl.com/products/product-catalog/view/entry-level-hotel-front-desk-solution/,Entry Level Hotel Front Desk Solution,"Competencies, Personality & Behavior"
+https://www.shl.com/products/product-catalog/view/entry-level-sales-solution/,Entry Level Sales Solution,"Competencies, Personality & Behavior"
+https://www.shl.com/products/product-catalog/view/entry-level-technical-support-solution/,Entry Level Technical Support Solution,"Personality & Behavior, Competencies"
+https://www.shl.com/products/product-catalog/view/etl-testing-new/,ETL Testing (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/executive-scenarios/,Executive Scenarios,Biodata & Situational Judgement
+https://www.shl.com/products/product-catalog/view/executive-scenarios-narrative-report/,Executive Scenarios Narrative Report,Biodata & Situational Judgement
+https://www.shl.com/products/product-catalog/view/executive-scenarios-profile-report/,Executive Scenarios Profile Report,Biodata & Situational Judgement
+https://www.shl.com/products/product-catalog/view/expressjs-new/,ExpressJS (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/filing-names-r1/,Filing - Names (R1),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/filing-numbers/,Filing - Numbers,Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/financial-accounting-new/,Financial Accounting (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/financial-and-banking-services-new/,Financial and Banking Services (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/fire-engineering-new/,Fire Engineering (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/following-instructions-v1-uk-r1/,Following Instructions v1 - UK (R1),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/following-instructions-v1-us-r2/,Following Instructions v1 - US (R2),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/food-and-beverage-services-new/,Food and Beverage Services (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/food-science-new/,Food Science (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/front-office-management-new/,Front Office Management (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/fundamentals-of-chemistry-new/,Fundamentals of Chemistry (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/fundamentals-of-physics-new/,Fundamentals of Physics (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/general-diseases-new/,General Diseases (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/geoinformatics-engineering-new/,Geoinformatics Engineering (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/geoscience-engineering-new/,Geoscience Engineering (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/git-new/,GIT (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/global-skills-assessment/,Global Skills Assessment,"Competencies, Knowledge & Skills"
+https://www.shl.com/products/product-catalog/view/graduate-scenarios/,Graduate Scenarios,Biodata & Situational Judgement
+https://www.shl.com/products/product-catalog/view/graduate-scenarios-narrative-report/,Graduate Scenarios Narrative Report,Biodata & Situational Judgement
+https://www.shl.com/products/product-catalog/view/graduate-scenarios-profile-report/,Graduate Scenarios Profile Report,Biodata & Situational Judgement
+https://www.shl.com/products/product-catalog/view/hibernate-new/,Hibernate (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/hipaa-security/,HIPAA (Security),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/hipo-assessment-report-1-0/,HiPo Assessment Report 1.0,"Competencies, Personality & Behavior"
+https://www.shl.com/products/product-catalog/view/hipo-assessment-report-2-0/,HiPo Assessment Report 2.0,"Competencies, Personality & Behavior"
+https://www.shl.com/products/product-catalog/view/hipo-unlocking-potential-report-2-0/,HiPo Unlocking Potential Report 2.0,Competencies
+https://www.shl.com/products/product-catalog/view/housekeeping-new/,Housekeeping (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/htmlcss-new/,HTML/CSS (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/html5-new/,HTML5 (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/human-resources-new/,Human Resources (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/ibm-datastage-new/,IBM DataStage (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/ibm-sterling-order-management-system-new/,IBM Sterling Order Management System (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/industrial-engineering-new/,Industrial Engineering (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/informatica-architecture-new/,Informatica (Architecture) (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/informatica-developer-new/,Informatica (Developer) (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/jenkins-new/,Jenkins (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/job-control-language-new/,Job Control Language (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/jquery-new/,jQuery (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/kubernetes-new/,Kubernetes (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/linux-administration-new/,Linux Administration (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/linux-operating-system/,Linux Operating System,Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/linux-programming-general/,Linux Programming (General),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/load-runner-new/,Load Runner (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/management-scenarios/,Management Scenarios,Biodata & Situational Judgement
+https://www.shl.com/products/product-catalog/view/managerial-scenarios-candidate-report/,Managerial Scenarios Candidate Report,Biodata & Situational Judgement
+https://www.shl.com/products/product-catalog/view/managerial-scenarios-narrative-report/,Managerial Scenarios Narrative Report,Biodata & Situational Judgement
+https://www.shl.com/products/product-catalog/view/managerial-scenarios-profile-report/,Managerial Scenarios Profile Report,Biodata & Situational Judgement
+https://www.shl.com/products/product-catalog/view/manual-testing-new/,Manual Testing (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/mechanical-and-vigilance-focus-8-0/,Manufac. & Indust. - Mechanical & Vigilance 8.0,"Ability & Aptitude, Personality & Behavior"
+https://www.shl.com/products/product-catalog/view/safety-and-dependability-focus-8-0/,Manufac. & Indust. - Safety & Dependability 8.0,"Personality & Behavior, Ability & Aptitude"
+https://www.shl.com/products/product-catalog/view/essential-focus-8-0/,Manufacturing & Industrial - Essential Focus 8.0,Personality & Behavior
+https://www.shl.com/products/product-catalog/view/mechanical-focus-8-0/,Manufacturing & Industrial - Mechanical Focus 8.0,"Ability & Aptitude, Personality & Behavior"
+https://www.shl.com/products/product-catalog/view/vigilance-focus-8-0/,Manufacturing & Industrial - Vigilance Focus 8.0,"Ability & Aptitude, Personality & Behavior"
+https://www.shl.com/products/product-catalog/view/marketing-new/,Marketing (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/maven-new/,Maven (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/mechanical-engineering-new/,Mechanical Engineering (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/mechatronics-engineering-new/,Mechatronics Engineering (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/medical-terminology-new/,Medical Terminology (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/metallurgical-engineering-new/,Metallurgical Engineering (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/mfs-360-enterprise-leadership-report/,MFS 360 Enterprise Leadership Report,Development & 360
+https://www.shl.com/products/product-catalog/view/mfs-360-ucf-group-report/,MFS 360 UCF Group Report,Development & 360
+https://www.shl.com/products/product-catalog/view/mfs-360-ucf-performance-potential-dev-tips-report/,MFS 360 UCF Performance Potential Dev Tips Report,Development & 360
+https://www.shl.com/products/product-catalog/view/mfs-360-ucf-standard-report/,MFS 360 UCF Standard Report,Development & 360
+https://www.shl.com/products/product-catalog/view/micro-focus-unified-functional-testing-new/,Micro Focus Unified Functional Testing (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/microservices-new/,Microservices (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/microsoft-dynamics-development-new/,Microsoft Dynamics Development (New),"Knowledge & Skills, Development & 360"
+https://www.shl.com/products/product-catalog/view/microsoft-excel-365-essentials-new/,Microsoft Excel 365 - Essentials (New),"Knowledge & Skills, Simulations/Situational"
+https://www.shl.com/products/product-catalog/view/microsoft-excel-365-new/,Microsoft Excel 365 (New),"Knowledge & Skills, Simulations/Situational"
+https://www.shl.com/products/product-catalog/view/microsoft-outlook-2013-adaptive/,Microsoft Outlook 2013 (adaptive),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/microsoft-powerpoint-365-essentials-new/,Microsoft PowerPoint 365 - Essentials (New),"Knowledge & Skills, Simulations/Situational"
+https://www.shl.com/products/product-catalog/view/microsoft-sql-server-2014-programming/,Microsoft SQL Server 2014 Programming,Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/microsoft-windows-server-2012-administration/,Microsoft Windows Server 2012 Administration,Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/microsoft-word-365-essentials-new/,Microsoft Word 365 - Essentials (New),"Knowledge & Skills, Simulations/Situational"
+https://www.shl.com/products/product-catalog/view/microsoft-word-365-new/,Microsoft Word 365 (New),"Simulations/Situational, Knowledge & Skills"
+https://www.shl.com/products/product-catalog/view/mineral-engineering-new/,Mineral Engineering (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/mining-engineering-new/,Mining Engineering (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/mobility-new/,Mobility (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/molecular-biology-new/,Molecular Biology (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/mongodb-new/,MongoDB (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/motivation-questionnaire-mqm5/,Motivation Questionnaire MQM5,Personality & Behavior
+https://www.shl.com/products/product-catalog/view/mq-candidate-motivation-report/,MQ Candidate Motivation Report,Personality & Behavior
+https://www.shl.com/products/product-catalog/view/mq-employee-motivation-report/,MQ Employee Motivation Report,Personality & Behavior
+https://www.shl.com/products/product-catalog/view/mq-motivation-report-pack/,MQ Motivation Report Pack,Personality & Behavior
+https://www.shl.com/products/product-catalog/view/mq-profile/,MQ Profile,Personality & Behavior
+https://www.shl.com/products/product-catalog/view/ms-access-new/,MS Access (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/ms-excel-new/,MS Excel (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/ms-office-basic-computer-literacy-new/,MS Office Basic Computer Literacy (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/ms-office-basic-computer-literacy-sim-new/,MS Office Basic Computer Literacy (Sim) (New),Simulations/Situational
+https://www.shl.com/products/product-catalog/view/ms-powerpoint-new/,MS PowerPoint (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/ms-word-new/,MS Word (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/mulesoft-development-new/,MuleSoft Development (New),"Knowledge & Skills, Development & 360"
+https://www.shl.com/products/product-catalog/view/multitasking-ability/,Multitasking Ability,"Ability & Aptitude, Knowledge & Skills, Simulations/Situational"
+https://www.shl.com/products/product-catalog/view/networking-and-implementation-new/,Networking and Implementation (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/node-js-new/,Node.js (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/nursing-new/,Nursing (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/occupational-personality-questionnaire-opq32r/,Occupational Personality Questionnaire OPQ32r,Personality & Behavior
+https://www.shl.com/products/product-catalog/view/operations-management-new/,Operations Management (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/opq-candidate-plus-report/,OPQ Candidate Plus Report,Personality & Behavior
+https://www.shl.com/products/product-catalog/view/opq-candidate-report-2-0/,OPQ Candidate Report 2.0,Personality & Behavior
+https://www.shl.com/products/product-catalog/view/opq-emotional-intelligence-report/,OPQ Emotional Intelligence Report,Personality & Behavior
+https://www.shl.com/products/product-catalog/view/opq-leadership-report/,OPQ Leadership Report,Personality & Behavior
+https://www.shl.com/products/product-catalog/view/opq-manager-plus-report/,OPQ Manager Plus Report,Personality & Behavior
+https://www.shl.com/products/product-catalog/view/opq-manager-plus-report-2-0/,OPQ Manager Plus Report 2.0,Personality & Behavior
+https://www.shl.com/products/product-catalog/view/opq-maximising-your-learning-report/,OPQ Maximising your Learning Report,Personality & Behavior
+https://www.shl.com/products/product-catalog/view/opq-mq-sales-report/,OPQ MQ Sales Report,Personality & Behavior
+https://www.shl.com/products/product-catalog/view/opq-premium-plus-report/,OPQ Premium Plus Report,Personality & Behavior
+https://www.shl.com/products/product-catalog/view/opq-premium-plus-report-2-0/,OPQ Premium Plus Report 2.0,Personality & Behavior
+https://www.shl.com/products/product-catalog/view/opq-profile-report/,OPQ Profile Report,Personality & Behavior
+https://www.shl.com/products/product-catalog/view/opq-team-impact-group-development-report/,OPQ Team Impact Group Development Report,"Personality & Behavior, Development & 360"
+https://www.shl.com/products/product-catalog/view/opq-team-impact-individual-development-report/,OPQ Team Impact Individual Development Report,"Personality & Behavior, Development & 360"
+https://www.shl.com/products/product-catalog/view/opq-team-impact-selection-report/,OPQ Team Impact Selection Report,Personality & Behavior
+https://www.shl.com/products/product-catalog/view/opq-team-types-and-leadership-styles-profile/,OPQ Team Types & Leadership Styles Profile,Personality & Behavior
+https://www.shl.com/products/product-catalog/view/opq-team-types-and-leadership-styles-report/,OPQ Team Types and Leadership Styles Report,Personality & Behavior
+https://www.shl.com/products/product-catalog/view/opq-ucf-development-action-planner-report/,OPQ UCF Development Action Planner Report 1.0,"Personality & Behavior, Development & 360"
+https://www.shl.com/products/product-catalog/view/opq-ucf-development-action-planner-report-2-0/,OPQ UCF Development Action Planner Report 2.0,"Personality & Behavior, Development & 360"
+https://www.shl.com/products/product-catalog/view/opq-universal-competency-report/,OPQ Universal Competency Report 1.0,"Personality & Behavior, Competencies"
+https://www.shl.com/products/product-catalog/view/opq-universal-competency-report-2-0/,OPQ Universal Competency Report 2.0,"Personality & Behavior, Competencies"
+https://www.shl.com/products/product-catalog/view/opq-user-and-managers-report/,OPQ User and Managers Report,Personality & Behavior
+https://www.shl.com/products/product-catalog/view/opq-user-report/,OPQ User Report,"Personality & Behavior, Simulations/Situational"
+https://www.shl.com/products/product-catalog/view/oracle-dba-advanced-level-new/,Oracle DBA (Advanced Level) (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/oracle-dba-entry-level-new/,Oracle DBA (Entry Level) (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/oracle-plsql-new/,Oracle PL/SQL (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/oracle-weblogic-server-new/,Oracle WebLogic Server (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/organic-chemistry-new/,Organic Chemistry (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/paint-technology-new/,Paint Technology (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/pediatrics-new/,Pediatrics (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/pega-development-new/,Pega Development (New),"Knowledge & Skills, Development & 360"
+https://www.shl.com/products/product-catalog/view/perl-new/,Perl (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/petrochemical-engineering-new/,Petrochemical Engineering (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/petroleum-engineering-new/,Petroleum Engineering (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/pharmaceutical-analysis-new/,Pharmaceutical Analysis (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/pharmaceutical-chemistry-new/,Pharmaceutical Chemistry (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/pharmaceutical-science-new/,Pharmaceutical Science (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/pharmaceutics-new/,Pharmaceutics (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/pharmacology-new/,Pharmacology (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/php-new/,PHP (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/pjm-development-report/,PJM Development Report,"Competencies, Ability & Aptitude, Personality & Behavior, Development & 360"
+https://www.shl.com/products/product-catalog/view/pjm-selection-report/,PJM Selection Report,"Ability & Aptitude, Competencies, Personality & Behavior"
+https://www.shl.com/products/product-catalog/view/polymer-engineering-new/,Polymer Engineering (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/power-electronics-and-drives-new/,Power Electronics and Drives (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/power-system-engineering-new/,Power System Engineering (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/prism-new/,Prism (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/production-and-industrial-engineering-new/,Production and Industrial Engineering (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/production-engineering-new/,Production Engineering (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/programming-concepts/,Programming Concepts,Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/project-management-2013/,Project Management (2013),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/proofreading-v1/,Proofreading v1,Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/python-new/,Python (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/r-programming-new/,R Programming (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/reactjs-new/,ReactJS (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/reading-comprehension-english-v1/,Reading Comprehension - English v1,Ability & Aptitude
+https://www.shl.com/products/product-catalog/view/reading-comprehension-spanish-v1/,Reading Comprehension - Spanish v1,Ability & Aptitude
+https://www.shl.com/products/product-catalog/view/reading-comprehension-v2/,Reading Comprehension v2,Ability & Aptitude
+https://www.shl.com/products/product-catalog/view/remoteworkq/,RemoteWorkQ,Competencies
+https://www.shl.com/products/product-catalog/view/remoteworkq-manager-report/,RemoteWorkQ Manager Report,Competencies
+https://www.shl.com/products/product-catalog/view/remoteworkq-participant-report/,RemoteWorkQ Participant Report,Competencies
+https://www.shl.com/products/product-catalog/view/restful-web-services-new/,RESTful Web Services (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/retail-sales-and-service-simulation/,Retail Sales and Service Simulation,"Biodata & Situational Judgement, Knowledge & Skills, Simulations/Situational, Ability & Aptitude"
+https://www.shl.com/products/product-catalog/view/reviewing-forms-us-r1/,Reviewing Forms - US (R1),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/ruby-new/,Ruby (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/ruby-on-rails-new/,Ruby on Rails (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/sales-and-service-phone-simulation/,Sales & Service Phone Simulation,"Simulations/Situational, Biodata & Situational Judgement"
+https://www.shl.com/products/product-catalog/view/sales-and-service-phone-solution/,Sales & Service Phone Solution,"Biodata & Situational Judgement, Personality & Behavior, Simulations/Situational"
+https://www.shl.com/products/product-catalog/view/sales-interview-guide/,Sales Interview Guide,Personality & Behavior
+https://www.shl.com/products/product-catalog/view/sales-profiler-cards/,Sales Profiler Cards,Personality & Behavior
+https://www.shl.com/products/product-catalog/view/sales-transformation-report-individual-contributor/,Sales Transformation 1.0 - Individual Contributor,Personality & Behavior
+https://www.shl.com/products/product-catalog/view/salestransformationreport2-0-individualcontributor/,Sales Transformation 2.0 - Individual Contributor,Personality & Behavior
+https://www.shl.com/products/product-catalog/view/search-engine-optimization-new/,Search Engine Optimization (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/selenium-new/,Selenium (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/shell-scripting-new/,Shell Scripting (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/shl-verify-interactive-inductive-reasoning/,SHL Verify Interactive - Inductive Reasoning,"Ability & Aptitude, Simulations/Situational"
+https://www.shl.com/products/product-catalog/view/shl-verify-interactive-deductive-reasoning/,SHL Verify Interactive – Deductive Reasoning,"Ability & Aptitude, Simulations/Situational"
+https://www.shl.com/products/product-catalog/view/shl-verify-interactive-numerical-reasoning/,SHL Verify Interactive – Numerical Reasoning,"Ability & Aptitude, Simulations/Situational"
+https://www.shl.com/products/product-catalog/view/shl-verify-interactive-g/,SHL Verify Interactive G+,Ability & Aptitude
+https://www.shl.com/products/product-catalog/view/shl-verify-interactive-numerical-calculation/,SHL Verify Interactive Numerical Calculation,Ability & Aptitude
+https://www.shl.com/products/product-catalog/view/siebel-development-new/,Siebel Development (New),"Knowledge & Skills, Development & 360"
+https://www.shl.com/products/product-catalog/view/smart-interview-live/,Smart Interview Live,Personality & Behavior
+https://www.shl.com/products/product-catalog/view/smart-interview-live-coding/,Smart Interview Live Coding,Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/smart-interview-on-demand/,Smart Interview On Demand,Personality & Behavior
+https://www.shl.com/products/product-catalog/view/social-media-new/,Social Media (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/software-business-analysis/,Software Business Analysis,Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/sonarqube-new/,SonarQube (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/spelling-u-s-new/,Spelling (U.S.) (New),"Knowledge & Skills, Simulations/Situational"
+https://www.shl.com/products/product-catalog/view/split-screen-typing-test-form-1/,Split Screen Typing Test - Form 1,"Ability & Aptitude, Knowledge & Skills"
+https://www.shl.com/products/product-catalog/view/spring-new/,Spring (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/sql-new/,SQL (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/sql-server-new/,SQL Server (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/sql-server-analysis-services-%28ssas%29-%28new%29/,SQL Server Analysis Services (SSAS) (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/sql-server-integration-services-ssis-new/,SQL Server Integration Services (SSIS) (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/sql-server-reporting-services-ssrs-new/,SQL Server Reporting Services (SSRS) (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/statistical-analysis-system-new/,Statistical Analysis System (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/struts-new/,Struts (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/svar-spoken-english-aus/,SVAR - Spoken English (AUS),Simulations/Situational
+https://www.shl.com/products/product-catalog/view/svar-spoken-english-indian-accent-new/,SVAR - Spoken English (Indian Accent)  (New),Simulations/Situational
+https://www.shl.com/products/product-catalog/view/svar-spoken-english-u-k/,SVAR - Spoken English (U.K.),"Simulations/Situational, Knowledge & Skills"
+https://www.shl.com/products/product-catalog/view/svar-spoken-english-us-new/,SVAR - Spoken English (US)  (New),Simulations/Situational
+https://www.shl.com/products/product-catalog/view/svar-spoken-french-canadian-new/,SVAR - Spoken French (Canadian) (New),Simulations/Situational
+https://www.shl.com/products/product-catalog/view/svar-spoken-french-european-new/,SVAR - Spoken French (European) (New),Simulations/Situational
+https://www.shl.com/products/product-catalog/view/svar-spoken-spanish-castilian-new/,SVAR - Spoken Spanish (Castilian) (New),Simulations/Situational
+https://www.shl.com/products/product-catalog/view/svar-spoken-spanish-north-american-new/,SVAR - Spoken Spanish (North American) (New),Simulations/Situational
+https://www.shl.com/products/product-catalog/view/swing-new/,Swing (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/tableau-new/,Tableau (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/telecommunications-engineering-new/,Telecommunications Engineering (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/teradata-development-new/,Teradata Development (New),"Knowledge & Skills, Development & 360"
+https://www.shl.com/products/product-catalog/view/time-management-u-s/,Time Management (U.S.),"Knowledge & Skills, Simulations/Situational"
+https://www.shl.com/products/product-catalog/view/training-development/,Training Development,"Knowledge & Skills, Development & 360"
+https://www.shl.com/products/product-catalog/view/typing-new/,Typing (New),Simulations/Situational
+https://www.shl.com/products/product-catalog/view/uipath-rpa-development-new/,UiPath RPA Development (New),"Knowledge & Skills, Development & 360"
+https://www.shl.com/products/product-catalog/view/universal-competency-framework-interview-guide/,Universal Competency Framework Interview Guide,"Competencies, Personality & Behavior"
+https://www.shl.com/products/product-catalog/view/universal-competency-framework-job-profiling-guide/,Universal Competency Framework Job profiling guide,"Competencies, Personality & Behavior"
+https://www.shl.com/products/product-catalog/view/universal-competency-framework-profiler-cards-44/,Universal Competency Framework Profiler Cards (44),"Competencies, Personality & Behavior"
+https://www.shl.com/products/product-catalog/view/unix-new/,UNIX (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/vb-net-new/,VB.NET (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/verify-deductive-reasoning/,Verify - Deductive Reasoning,Ability & Aptitude
+https://www.shl.com/products/product-catalog/view/verify-following-instructions/,Verify - Following Instructions,Ability & Aptitude
+https://www.shl.com/products/product-catalog/view/verify-g/,Verify - G+,Ability & Aptitude
+https://www.shl.com/products/product-catalog/view/verify-general-ability-screen/,Verify - General Ability Screen,Ability & Aptitude
+https://www.shl.com/products/product-catalog/view/verify-inductive-reasoning-2014/,Verify - Inductive Reasoning (2014),Ability & Aptitude
+https://www.shl.com/products/product-catalog/view/verify-numerical-ability/,Verify - Numerical Ability,Ability & Aptitude
+https://www.shl.com/products/product-catalog/view/verify-technical-checking-next-generation/,Verify - Technical Checking - Next Generation,Ability & Aptitude
+https://www.shl.com/products/product-catalog/view/verify-verbal-ability-next-generation/,Verify - Verbal Ability - Next Generation,Ability & Aptitude
+https://www.shl.com/products/product-catalog/view/verify-working-with-information/,Verify - Working with Information,Ability & Aptitude
+https://www.shl.com/products/product-catalog/view/verify-g-ability-test-report/,Verify G+ - Ability Test Report,Ability & Aptitude
+https://www.shl.com/products/product-catalog/view/verify-g-candidate-report/,Verify G+ - Candidate Report,Ability & Aptitude
+https://www.shl.com/products/product-catalog/view/verify-interactive-ability-report/,Verify Interactive Ability Report,Ability & Aptitude
+https://www.shl.com/products/product-catalog/view/verify-interactive-g-candidate-report/,Verify Interactive G+ Candidate Report,Ability & Aptitude
+https://www.shl.com/products/product-catalog/view/verify-interactive-g-report/,Verify Interactive G+ Report,Ability & Aptitude
+https://www.shl.com/products/product-catalog/view/verify-interactive-process-monitoring/,Verify Interactive Process Monitoring,Ability & Aptitude
+https://www.shl.com/products/product-catalog/view/virtual-assessment-and-development-centers/,Virtual Assessment and Development Centers,"Personality & Behavior, Development & 360"
+https://www.shl.com/products/product-catalog/view/visual-basic-for-applications-new/,Visual Basic for Applications (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/visual-comparison-uk/,Visual Comparison - UK,Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/visual-comparison-us/,Visual Comparison - US,Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/vlsi-and-embedded-systems-new/,VLSI and Embedded Systems (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/what-is-the-value-us/,What Is The Value - US,Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/workplace-administration-skills-new/,Workplace Administration Skills (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/workplace-health-and-safety-new/,Workplace Health and Safety (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/writex-email-writing-customer-service-new/,WriteX - Email Writing (Customer Service) (New),Simulations/Situational
+https://www.shl.com/products/product-catalog/view/writex-email-writing-managerial-new/,WriteX - Email Writing (Managerial) (New),Simulations/Situational
+https://www.shl.com/products/product-catalog/view/writex-email-writing-sales-new/,WriteX - Email Writing (Sales) (New),"Biodata & Situational Judgement, Simulations/Situational"
+https://www.shl.com/products/product-catalog/view/written-english-v1/,Written English v1,Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/written-spanish/,Written Spanish,Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/zabbix-new/,Zabbix (New),Knowledge & Skills
+https://www.shl.com/products/product-catalog/view/360-digital-report/,360 Digital Report,Development & 360_root = p
+            break,,
+https://www.shl.com/products/product-catalog/view/360-multi-rater-feedback-system-mfs/,360° Multi-Rater Feedback System (MFS),"Development & 360, Personality & Behavior"
+https://www.shl.com/products/product-catalog/view/claimsoperations-supervisor-solution/,Claims/Operations Supervisor Solution,"Personality & Behavior, Simulations/Situational, Ability & Aptitude, Biodata & Situational Judgement"
+https://www.shl.com/products/product-catalog/view/contact-center-customer-service-8-0/,Contact Center Customer Service + 8.0,"Ability & Aptitude, Biodata & Situational Judgement, Competencies, Personality & Behavior, Simulations/Situational"
+https://www.shl.com/products/product-catalog/view/contact-center-customer-service-8-0-4269/,Contact Center Customer Service 8.0,"Simulations/Situational, Biodata & Situational Judgement, Competencies, Personality & Behavior"
+https://www.shl.com/products/product-catalog/view/contact-center-manager-short-form/,Contact Center Manager - Short Form,"Ability & Aptitude, Biodata & Situational Judgement, Personality & Behavior, Simulations/Situational"
+https://www.shl.com/products/product-catalog/view/contact-center-sales-and-service-8-0/,Contact Center Sales & Service + 8.0,"Personality & Behavior, Biodata & Situational Judgement, Competencies, Ability & Aptitude, Simulations/Situational"
+https://www.shl.com/products/product-catalog/view/contact-center-sales-and-service-8-0-4268/,Contact Center Sales & Service 8.0,"Simulations/Situational, Biodata & Situational Judgement, Competencies, Personality & Behavior"
+https://www.shl.com/products/product-catalog/view/contact-center-team-leadcoach-short-form/,Contact Center Team Lead/Coach - Short Form,"Ability & Aptitude, Biodata & Situational Judgement, Personality & Behavior, Simulations/Situational"
+https://www.shl.com/products/product-catalog/view/contact-centre-agent-solution-uk/,Contact Centre Agent Solution - UK,"Ability & Aptitude, Biodata & Situational Judgement, Personality & Behavior, Simulations/Situational"
+https://www.shl.com/products/product-catalog/view/customer-service-short-form/,Customer Service - Short Form,"Ability & Aptitude, Biodata & Situational Judgement, Personality & Behavior, Competencies"
+https://www.shl.com/products/product-catalog/view/customer-service-short-form-uk/,Customer Service - Short Form - UK,"Ability & Aptitude, Biodata & Situational Judgement, Personality & Behavior, Competencies"
+https://www.shl.com/products/product-catalog/view/customer-service-with-sales-short-form/,Customer Service with Sales - Short Form,"Ability & Aptitude, Biodata & Situational Judgement, Personality & Behavior, Competencies"
+https://www.shl.com/products/product-catalog/view/director-short-form/,Director - Short Form,"Ability & Aptitude, Biodata & Situational Judgement, Personality & Behavior"
+https://www.shl.com/products/product-catalog/view/financial-services-representative-solution/,Financial Services Representative Solution,"Ability & Aptitude, Biodata & Situational Judgement, Personality & Behavior"
+https://www.shl.com/products/product-catalog/view/front-desk-associate-solution/,Front Desk Associate Solution,"Ability & Aptitude, Biodata & Situational Judgement, Personality & Behavior"
+https://www.shl.com/products/product-catalog/view/gaming-associate-solution/,Gaming Associate Solution,"Ability & Aptitude, Biodata & Situational Judgement, Personality & Behavior, Simulations/Situational"
+https://www.shl.com/products/product-catalog/view/gaming-manager-solution/,Gaming Manager Solution,"Simulations/Situational, Ability & Aptitude, Biodata & Situational Judgement, Knowledge & Skills, Personality & Behavior"
+https://www.shl.com/products/product-catalog/view/general-entry-level-all-industries-7-0-solution/,General Entry Level - All Industries 7.0 Solution,Biodata & Situational Judgement
+https://www.shl.com/products/product-catalog/view/general-entry-level-all-industries-7-1-solution/,General Entry Level - All Industries 7.1 Solution,Biodata & Situational Judgement
+https://www.shl.com/products/product-catalog/view/general-entry-level-all-industries-7-1%28americas%29/,General Entry Level - All Industries 7.1(Americas),Biodata & Situational Judgement
+https://www.shl.com/products/product-catalog/view/general-entry-level-data-entry-7-0-solution/,General Entry Level – Data Entry 7.0 Solution,"Biodata & Situational Judgement, Knowledge & Skills"
+https://www.shl.com/products/product-catalog/view/graduate-8-0-job-focused-assessment/,Graduate + 8.0 Job Focused Assessment,"Ability & Aptitude, Biodata & Situational Judgement, Personality & Behavior"
+https://www.shl.com/products/product-catalog/view/graduate-7-1-job-focused-assessment/,Graduate 7.1 Job Focused Assessment,"Biodata & Situational Judgement, Competencies"
+https://www.shl.com/products/product-catalog/view/graduate-8-0-job-focused-assessment-4228/,Graduate 8.0 Job Focused Assessment,"Personality & Behavior, Biodata & Situational Judgement"
+https://www.shl.com/products/product-catalog/view/guest-service-team-7-0-solution/,Guest Service Team 7.0 Solution,Biodata & Situational Judgement
+https://www.shl.com/products/product-catalog/view/guest-services-associate-solution/,Guest Services Associate Solution,"Ability & Aptitude, Biodata & Situational Judgement, Personality & Behavior, Simulations/Situational"
+https://www.shl.com/products/product-catalog/view/healthcare-aide-7-0-solution/,Healthcare Aide 7.0 Solution,Biodata & Situational Judgement
+https://www.shl.com/products/product-catalog/view/healthcare-call-center-agent-solution/,Healthcare Call Center Agent Solution,"Ability & Aptitude, Biodata & Situational Judgement, Personality & Behavior, Simulations/Situational"
+https://www.shl.com/products/product-catalog/view/healthcare-service-associate-solution/,Healthcare Service Associate Solution,"Ability & Aptitude, Biodata & Situational Judgement, Personality & Behavior"
+https://www.shl.com/products/product-catalog/view/healthcare-support-specialist-solution/,Healthcare Support Specialist Solution,"Ability & Aptitude, Biodata & Situational Judgement, Personality & Behavior"
+https://www.shl.com/products/product-catalog/view/home-health-aide-solution/,Home Health Aide Solution,"Ability & Aptitude, Biodata & Situational Judgement, Personality & Behavior"
+https://www.shl.com/products/product-catalog/view/hospitality-manager-solution/,Hospitality Manager Solution,"Ability & Aptitude, Biodata & Situational Judgement, Knowledge & Skills, Personality & Behavior"
+https://www.shl.com/products/product-catalog/view/host-solution/,Host Solution,"Biodata & Situational Judgement, Personality & Behavior"
+https://www.shl.com/products/product-catalog/view/industrial-entry-level-7-0-solution/,Industrial - Entry Level 7.0 Solution,Biodata & Situational Judgement
+https://www.shl.com/products/product-catalog/view/industrial-entry-level-7-1-%28americas%29/,Industrial - Entry Level 7.1 (Americas),Biodata & Situational Judgement
+https://www.shl.com/products/product-catalog/view/industrial-entry-level-7-1-%28international%29/,Industrial - Entry Level 7.1 (International),Biodata & Situational Judgement
+https://www.shl.com/products/product-catalog/view/industrial-professional-and-skilled-7-0-solution/,Industrial - Professional and Skilled 7.0 Solution,"Ability & Aptitude, Biodata & Situational Judgement, Knowledge & Skills"
+https://www.shl.com/products/product-catalog/view/industrial-semi-skilled-7-1-%28americas%29/,Industrial - Semi-skilled 7.1 (Americas),"Biodata & Situational Judgement, Knowledge & Skills"
+https://www.shl.com/products/product-catalog/view/industrial-semi-skilled-7-1-%28international%29/,Industrial - Semi-skilled 7.1 (International),"Biodata & Situational Judgement, Knowledge & Skills"
+https://www.shl.com/products/product-catalog/view/industrial-professional-and-skilled-7-1-%28americas%29/,Industrial Professional and Skilled 7.1 (Americas),"Ability & Aptitude, Biodata & Situational Judgement, Knowledge & Skills"
+https://www.shl.com/products/product-catalog/view/industrial-professional-and-skilled-7-1-solution/,Industrial Professional and Skilled 7.1 Solution,"Ability & Aptitude, Biodata & Situational Judgement, Knowledge & Skills"
+https://www.shl.com/products/product-catalog/view/installation-and-repair-technician-solution/,Installation and Repair Technician Solution,"Ability & Aptitude, Biodata & Situational Judgement, Personality & Behavior, Simulations/Situational"
+https://www.shl.com/products/product-catalog/view/insurance-account-manager-solution/,Insurance Account Manager Solution,"Ability & Aptitude, Biodata & Situational Judgement, Personality & Behavior, Simulations/Situational"
+https://www.shl.com/products/product-catalog/view/insurance-administrative-assistant-solution/,Insurance Administrative Assistant Solution,"Ability & Aptitude, Biodata & Situational Judgement, Personality & Behavior, Simulations/Situational"
+https://www.shl.com/products/product-catalog/view/insurance-agent-solution/,Insurance Agent Solution,"Ability & Aptitude, Biodata & Situational Judgement, Personality & Behavior"
+https://www.shl.com/products/product-catalog/view/insurance-director-solution/,Insurance Director Solution,"Ability & Aptitude, Biodata & Situational Judgement, Personality & Behavior"
+https://www.shl.com/products/product-catalog/view/insurance-sales-manager-solution/,Insurance Sales Manager Solution,"Ability & Aptitude, Biodata & Situational Judgement, Personality & Behavior, Simulations/Situational"
+https://www.shl.com/products/product-catalog/view/manager-short-form/,Manager - Short Form,"Ability & Aptitude, Biodata & Situational Judgement, Knowledge & Skills, Personality & Behavior, Simulations/Situational"
+https://www.shl.com/products/product-catalog/view/manager-7-0-solution-3955/,Manager + 7.0 Solution,"Ability & Aptitude, Biodata & Situational Judgement, Competencies"
+https://www.shl.com/products/product-catalog/view/manager-7-1-solution-4242/,Manager + 7.1 (Americas),"Biodata & Situational Judgement, Competencies, Personality & Behavior"
+https://www.shl.com/products/product-catalog/view/manager-7-1-%28international%29/,Manager + 7.1 (International),"Biodata & Situational Judgement, Competencies, Personality & Behavior"
+https://www.shl.com/products/product-catalog/view/manager-7-0-solution/,Manager 7.0 Solution,"Biodata & Situational Judgement, Competencies"
+https://www.shl.com/products/product-catalog/view/manager-7-1-%28americas%29/,Manager 7.1 (Americas),"Biodata & Situational Judgement, Competencies, Personality & Behavior"
+https://www.shl.com/products/product-catalog/view/manager-7-1-solution/,Manager 7.1 (International),"Biodata & Situational Judgement, Competencies, Personality & Behavior"
+https://www.shl.com/products/product-catalog/view/manager-8-0-jfa/,Manager 8.0 JFA,"Biodata & Situational Judgement, Knowledge & Skills, Personality & Behavior"
+https://www.shl.com/products/product-catalog/view/manager-8-0-jfa-4310/,Manager 8.0+ JFA,"Biodata & Situational Judgement, Knowledge & Skills, Personality & Behavior"
+https://www.shl.com/products/product-catalog/view/manufacturing-production-team-member/,Manufacturing Production Team Member,"Ability & Aptitude, Biodata & Situational Judgement"
+https://www.shl.com/products/product-catalog/view/manufacturing-skilled-maintenance-worker/,Manufacturing Skilled Maintenance Worker,"Ability & Aptitude, Biodata & Situational Judgement, Knowledge & Skills"
+https://www.shl.com/products/product-catalog/view/network-engineeranalyst-solution/,Network Engineer/Analyst Solution,"Personality & Behavior, Simulations/Situational, Knowledge & Skills, Biodata & Situational Judgement, Ability & Aptitude"
+https://www.shl.com/products/product-catalog/view/nurse-leader-solution/,Nurse Leader Solution,"Simulations/Situational, Ability & Aptitude, Biodata & Situational Judgement, Personality & Behavior"
+https://www.shl.com/products/product-catalog/view/nurse-solution/,Nurse Solution,"Personality & Behavior, Ability & Aptitude, Biodata & Situational Judgement"
+https://www.shl.com/products/product-catalog/view/nursing-assistant-solution/,Nursing Assistant Solution,"Ability & Aptitude, Biodata & Situational Judgement, Personality & Behavior"
+https://www.shl.com/products/product-catalog/view/personal-banker-short-form/,Personal Banker - Short Form,"Ability & Aptitude, Biodata & Situational Judgement, Knowledge & Skills, Personality & Behavior, Simulations/Situational"
+https://www.shl.com/products/product-catalog/view/phone-banker-short-form/,Phone Banker - Short Form,"Ability & Aptitude, Biodata & Situational Judgement, Personality & Behavior"
+https://www.shl.com/products/product-catalog/view/prepline-cook-solution/,Prep/Line Cook Solution,"Ability & Aptitude, Biodata & Situational Judgement, Personality & Behavior"
+https://www.shl.com/products/product-catalog/view/professional-7-0-solution-3958/,Professional + 7.0 Solution,"Ability & Aptitude, Biodata & Situational Judgement, Competencies"
+https://www.shl.com/products/product-catalog/view/professional-7-1-%28americas%29/,Professional + 7.1 (Americas),"Biodata & Situational Judgement, Competencies, Personality & Behavior"
+https://www.shl.com/products/product-catalog/view/professional-7-1-solution/,Professional + 7.1 (International),"Biodata & Situational Judgement, Competencies, Personality & Behavior"
+https://www.shl.com/products/product-catalog/view/professional-7-0-solution/,Professional 7.0 Solution,"Biodata & Situational Judgement, Competencies"
+https://www.shl.com/products/product-catalog/view/professional-7-1-solution-4247/,Professional 7.1 (International),"Competencies, Biodata & Situational Judgement"
+https://www.shl.com/products/product-catalog/view/professional-8-0-jfa/,Professional 8.0 JFA,"Biodata & Situational Judgement, Knowledge & Skills, Personality & Behavior"
+https://www.shl.com/products/product-catalog/view/professionalindividual-contributor-short-form/,Professional/Individual Contributor - Short Form,"Ability & Aptitude, Biodata & Situational Judgement, Personality & Behavior, Simulations/Situational"
+https://www.shl.com/products/product-catalog/view/project-manager-short-form/,Project Manager - Short Form,"Ability & Aptitude, Biodata & Situational Judgement, Personality & Behavior, Simulations/Situational"
+https://www.shl.com/products/product-catalog/view/proof-operator-processing-specialist-short-form/,Proof Operator - Processing Specialist -Short Form,Simulations/Situational
+https://www.shl.com/products/product-catalog/view/reservation-agent-solution/,Reservation Agent Solution,"Ability & Aptitude, Personality & Behavior, Simulations/Situational, Biodata & Situational Judgement"
+https://www.shl.com/products/product-catalog/view/restaurant-manager-solution/,Restaurant Manager Solution,"Ability & Aptitude, Biodata & Situational Judgement, Personality & Behavior, Simulations/Situational"
+https://www.shl.com/products/product-catalog/view/restaurant-supervisor-solution/,Restaurant Supervisor Solution,"Ability & Aptitude, Biodata & Situational Judgement, Personality & Behavior"
+https://www.shl.com/products/product-catalog/view/retail-consultant-solution/,Retail Consultant Solution,"Ability & Aptitude, Biodata & Situational Judgement, Personality & Behavior"
+https://www.shl.com/products/product-catalog/view/retail-manager-w-sales-solution/,Retail Manager w/ Sales Solution,"Ability & Aptitude, Biodata & Situational Judgement, Personality & Behavior"
+https://www.shl.com/products/product-catalog/view/retail-sales-associate-solution/,Retail Sales Associate Solution,"Ability & Aptitude, Biodata & Situational Judgement, Personality & Behavior"
+https://www.shl.com/products/product-catalog/view/sales-director-solution/,Sales Director Solution,"Ability & Aptitude, Biodata & Situational Judgement, Personality & Behavior"
+https://www.shl.com/products/product-catalog/view/sales-engineer-solution/,Sales Engineer Solution,"Ability & Aptitude, Biodata & Situational Judgement, Knowledge & Skills, Personality & Behavior, Simulations/Situational"
+https://www.shl.com/products/product-catalog/view/sales-manager-solution/,Sales Manager Solution,"Ability & Aptitude, Biodata & Situational Judgement, Personality & Behavior"
+https://www.shl.com/products/product-catalog/view/sales-professional-7-0-solution/,Sales Professional 7.0 Solution,"Competencies, Biodata & Situational Judgement"
+https://www.shl.com/products/product-catalog/view/sales-professional-7-1-%28americas%29/,Sales Professional 7.1 (Americas),"Biodata & Situational Judgement, Competencies"
+https://www.shl.com/products/product-catalog/view/sales-professional-solution/,Sales Professional Solution,"Ability & Aptitude, Biodata & Situational Judgement, Personality & Behavior"
+https://www.shl.com/products/product-catalog/view/sales-representative-solution/,Sales Representative Solution,"Ability & Aptitude, Biodata & Situational Judgement, Personality & Behavior"
+https://www.shl.com/products/product-catalog/view/sales-supervisor-solution/,Sales Supervisor Solution,"Ability & Aptitude, Biodata & Situational Judgement, Personality & Behavior"
+https://www.shl.com/products/product-catalog/view/sales-support-specialist-solution/,Sales Support Specialist Solution,"Ability & Aptitude, Biodata & Situational Judgement, Personality & Behavior"
+https://www.shl.com/products/product-catalog/view/senior-insurance-agent-solution/,Senior Insurance Agent Solution,"Ability & Aptitude, Biodata & Situational Judgement, Personality & Behavior"
+https://www.shl.com/products/product-catalog/view/senior-sales-professional-solution/,Senior Sales Professional Solution,"Ability & Aptitude, Biodata & Situational Judgement, Personality & Behavior"
+https://www.shl.com/products/product-catalog/view/server-solution/,Server Solution,"Biodata & Situational Judgement, Ability & Aptitude, Personality & Behavior"
+https://www.shl.com/products/product-catalog/view/service-associate-solution/,Service Associate Solution,"Ability & Aptitude, Biodata & Situational Judgement, Personality & Behavior"
+https://www.shl.com/products/product-catalog/view/service-supervisor-solution/,Service Supervisor Solution,"Ability & Aptitude, Biodata & Situational Judgement, Personality & Behavior"
+https://www.shl.com/products/product-catalog/view/stock-clerk-solution/,Stock Clerk Solution,"Ability & Aptitude, Biodata & Situational Judgement, Personality & Behavior"
+https://www.shl.com/products/product-catalog/view/store-manager-7-0-solution/,Store Manager 7.0 Solution,"Biodata & Situational Judgement, Competencies"
+https://www.shl.com/products/product-catalog/view/store-manager-7-1-%28americas%29/,Store Manager 7.1 (Americas),"Biodata & Situational Judgement, Competencies"
+https://www.shl.com/products/product-catalog/view/store-manager-7-1-%28international%29/,Store Manager 7.1 (International),"Competencies, Biodata & Situational Judgement"
+https://www.shl.com/products/product-catalog/view/store-manager-solution/,Store Manager Solution,"Ability & Aptitude, Biodata & Situational Judgement, Personality & Behavior"
+https://www.shl.com/products/product-catalog/view/supervisor-short-form/,Supervisor - Short Form,Simulations/Situational
+https://www.shl.com/products/product-catalog/view/supervisor-7-0-solution/,Supervisor 7.0 Solution,"Biodata & Situational Judgement, Competencies, Simulations/Situational"
+https://www.shl.com/products/product-catalog/view/supervisor-7-1-%28americas%29/,Supervisor 7.1 (Americas),"Biodata & Situational Judgement, Competencies, Personality & Behavior, Simulations/Situational"
+https://www.shl.com/products/product-catalog/view/supervisor-7-1-%28international%29/,Supervisor 7.1 (International),"Personality & Behavior, Competencies, Biodata & Situational Judgement, Simulations/Situational"
+https://www.shl.com/products/product-catalog/view/support-associate-solution/,Support Associate Solution,"Ability & Aptitude, Biodata & Situational Judgement, Personality & Behavior, Simulations/Situational"
+https://www.shl.com/products/product-catalog/view/support-supervisor-solution/,Support Supervisor Solution,"Ability & Aptitude, Personality & Behavior, Simulations/Situational, Biodata & Situational Judgement"
+https://www.shl.com/products/product-catalog/view/technical-sales-associate-solution/,Technical Sales Associate Solution,"Ability & Aptitude, Biodata & Situational Judgement, Personality & Behavior"
+https://www.shl.com/products/product-catalog/view/techniciantechnologist-solution/,Technician/Technologist Solution,"Ability & Aptitude, Biodata & Situational Judgement, Personality & Behavior"
+https://www.shl.com/products/product-catalog/view/technology-professional-8-0-job-focused-assessment/,Technology Professional 8.0 Job Focused Assessment,"Competencies, Personality & Behavior"
+https://www.shl.com/products/product-catalog/view/telenurse-solution/,Telenurse Solution,"Ability & Aptitude, Biodata & Situational Judgement, Personality & Behavior"
+https://www.shl.com/products/product-catalog/view/teller-7-0/,Teller 7.0,"Biodata & Situational Judgement, Knowledge & Skills, Personality & Behavior, Simulations/Situational"
+https://www.shl.com/products/product-catalog/view/teller-with-sales-short-form/,Teller with Sales - Short Form,"Ability & Aptitude, Biodata & Situational Judgement, Knowledge & Skills, Personality & Behavior, Simulations/Situational"
+https://www.shl.com/products/product-catalog/view/transcriptionist-solution/,Transcriptionist Solution,"Ability & Aptitude, Biodata & Situational Judgement, Knowledge & Skills, Personality & Behavior"
+https://www.shl.com/products/product-catalog/view/workplace-safety-individual-7-0-solution/,Workplace Safety - Individual 7.0 Solution,Biodata & Situational Judgement
+https://www.shl.com/products/product-catalog/view/workplace-safety-individual-7-1-solution/,Workplace Safety - Individual 7.1 (Americas),Biodata & Situational Judgement
+https://www.shl.com/products/product-catalog/view/workplace-safety-team-7-0-solution/,Workplace Safety - Team 7.0 Solution,Biodata & Situational Judgement
+https://www.shl.com/products/product-catalog/view/workplace-safety-team-7-1-%28americas%29/,Workplace Safety - Team 7.1 (Americas),"Biodata & Situational Judgement, Competencies, Personality & Behavior"
+https://www.shl.com/products/product-catalog/view/workplace-safety-team-7-1-solution/,Workplace Safety - Team 7.1 (International),"Biodata & Situational Judgement, Competencies, Personality & Behavior"
+https://www.shl.com/products/product-catalog/view/workplace-safety-solution/,Workplace Safety Solution,"Biodata & Situational Judgement, Personality & Behavior"
