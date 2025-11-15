@@ -1,0 +1,17 @@
+# docker ignores
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.vscode
+.idea
+.env
+.git
+.gitignore
+dist
+build
+*.egg-info
+/.cache
+/.venv
+# keep artifacts if you want them in image - comment out next line if embedding artifacts
+# artifacts/

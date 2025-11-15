@@ -11,5 +11,4 @@ numpy
 rank_bm25
 pandas
 beautifulsoup4
-streamlit
 torch
